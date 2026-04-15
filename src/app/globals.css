@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0f172a;
+  --foreground: #e2e8f0;
+  --accent: #38bdf8;
+  --accent-green: #4ade80;
+  --accent-purple: #a78bfa;
+  --accent-orange: #fb923c;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --code-bg: #0d1117;
+  --sidebar-bg: #0f172a;
+  --sidebar-active: #1e293b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-green: var(--accent-green);
+  --color-accent-purple: var(--accent-purple);
+  --color-accent-orange: var(--accent-orange);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-code-bg: var(--code-bg);
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-active: var(--sidebar-active);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 3px;
+}
+
+/* Code block styling */
+pre {
+  border-radius: 8px !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+
+code {
+  font-family: var(--font-mono), 'Fira Code', 'JetBrains Mono', monospace !important;
+}
+
+/* Inline code */
+.inline-code {
+  background: var(--code-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.85em;
+  font-family: var(--font-mono), monospace;
+  color: var(--accent);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Chapter content typography */
+.chapter-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  border-bottom: 1px solid var(--card-border);
+  padding-bottom: 0.5rem;
+}
+
+.chapter-content h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--accent-green);
+}
+
+.chapter-content p {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.chapter-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.chapter-content ul li {
+  margin-bottom: 0.5rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+.chapter-content ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.chapter-content ol li {
+  margin-bottom: 0.5rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+/* Callout boxes */
+.callout {
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-left: 4px solid;
+}
+
+.callout-info {
+  background: rgba(56, 189, 248, 0.08);
+  border-color: var(--accent);
+}
+
+.callout-tip {
+  background: rgba(74, 222, 128, 0.08);
+  border-color: var(--accent-green);
+}
+
+.callout-warning {
+  background: rgba(251, 146, 60, 0.08);
+  border-color: var(--accent-orange);
+}
+
+.callout-pattern {
+  background: rgba(167, 139, 250, 0.08);
+  border-color: var(--accent-purple);
+}
